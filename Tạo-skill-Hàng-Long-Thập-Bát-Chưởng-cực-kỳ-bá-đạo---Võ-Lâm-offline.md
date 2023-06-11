@@ -28,3 +28,20 @@ BC: Max level
 BD: Hạn chế vũ khí:  không hạn chế sửa thành -2
 BQ: luyện skill hay không 1 là luyện , 0 là không
 BR: Ngũ hành của skill:kim là 0, mộc là 1, thủy là 2, hệ hỏa là 3, thủy là 4
+Sửa file: script\skill\huasan.lua
+
+![image](https://github.com/lichnt318/jx1/assets/84426320/ccf839a1-fc97-4113-befc-6556583f0759)
+
+![image](https://github.com/lichnt318/jx1/assets/84426320/f6ab9b31-1e06-4295-8ba5-b014c8484ce5)
+Copy và sửa
+![image](https://github.com/lichnt318/jx1/assets/84426320/39293b5d-d4b6-4934-9123-62939ab5852d)
+![image](https://github.com/lichnt318/jx1/assets/84426320/08116ac5-96b0-407f-a738-90fcacacdfb4)
+![image](https://github.com/lichnt318/jx1/assets/84426320/ff8e065e-df46-44ea-b3e0-f080f182c4bf)
+![image](https://github.com/lichnt318/jx1/assets/84426320/a82c00c2-7f10-41bf-880a-1787cb145cb3)
+![image](https://github.com/lichnt318/jx1/assets/84426320/4377a0b7-d9ce-4b81-8dfb-9218e6af4d40)
+![image](https://github.com/lichnt318/jx1/assets/84426320/aa54f714-b1de-49a6-90f6-d871a58b70d7)
+![image](https://github.com/lichnt318/jx1/assets/84426320/3438ce37-0ec3-4fd9-a7c4-bbfc5d5a8f82)
+![image](https://github.com/lichnt318/jx1/assets/84426320/e518f217-494e-4e93-9b8f-e1bd1b9a4525)
+![image](https://github.com/lichnt318/jx1/assets/84426320/049564bd-805f-496c-a622-69886ec5f850)
+
+
